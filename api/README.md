@@ -1,5 +1,13 @@
 # README
 
+Audit gems for known security vulnerabilities with:
+
+```
+bin/bundler-audit check --update
+```
+
+Audits also run on pushes and pull requests to main/master and weekly in GitHub Actions. Application-specific exceptions can be documented in `config/bundler-audit.yml`.
+
 This README would normally document whatever steps are necessary to get the
 application up and running.
 
