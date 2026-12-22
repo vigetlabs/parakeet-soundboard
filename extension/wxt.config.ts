@@ -6,7 +6,7 @@ export default defineConfig({
   srcDir: "src",
   manifest: ({ browser }) => ({
     name: "Parakeet Soundboard",
-    version: "1.3.6",
+    version: "1.4.0",
     permissions: ["scripting", "activeTab", "storage", "unlimitedStorage"],
     host_permissions: [
       "https://meet.google.com/*",
