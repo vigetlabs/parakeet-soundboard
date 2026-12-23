@@ -16,8 +16,9 @@ export default defineConfig({
     browser_specific_settings: {
       gecko: {
         id: "parakeet-soundboard@vigetx.com",
-        // 128+ is required for the "world": "MAIN" content script
-        strict_min_version: "128.0",
+        // 140+ is required for data_collection_permissions (and covers the
+        // "world": "MAIN" content script, 128+)
+        strict_min_version: "140.0",
         // The JWT and refresh token are sent to the Parakeet API
         data_collection_permissions: {
           required: ["authenticationInfo"],
